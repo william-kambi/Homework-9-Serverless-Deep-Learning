@@ -38,14 +38,3 @@ uv pip install -r requirements.txt
 docker build -t mlzoomcamp-2026-serverless .
 docker run --rm -p 9000:8080 mlzoomcamp-2026-serverless
 ```
-
-## Answers
-
-| Question | Answer |
-|---|---|
-| Q1 | `output` |
-| Q2 | 200x200 |
-| Q3 | -1.056 |
-| Q4 | 0.728 |
-| Q5 | `public.ecr.aws/lambda/python:3.13` |
-| Q6 | 0.728 |
